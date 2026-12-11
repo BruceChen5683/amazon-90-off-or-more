@@ -1,0 +1,52 @@
+{
+  "title": "折扣核验方法｜折扣码",
+  "description": "了解折扣码如何判断你手上的优惠是否符合所选商品与购买资格。",
+  "h1": "折扣核验方法",
+  "heroText": "折扣码面向已有优惠、想在下单前弄清限制的亚马逊美国站买家。",
+  "ctas": [
+    {
+      "label": "核验手上的优惠",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "method",
+      "title": "结果从哪来",
+      "body": "查询页逐项对照你填写的商品规格、购买资格和优惠条件。结果说明相符、冲突或待确认的理由，并按优惠类型给出官方付款前的核对步骤。"
+    },
+    {
+      "id": "scope",
+      "title": "不代领优惠",
+      "body": "本站不发放或兑换优惠，也不替你下单。"
+    },
+    {
+      "id": "operator",
+      "title": "谁在运营",
+      "body": "折扣码是由站主独立运营的网站。若你发现判断有误，可通过[联系与纠错](/contact/)说明是哪条条件。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "折扣码",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "折扣核验方法",
+            "item": "https://site.example/about/"
+          }
+        ]
+      }
+    ]
+  }
+}

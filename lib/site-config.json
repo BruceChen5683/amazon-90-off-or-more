@@ -1,0 +1,787 @@
+{
+  "title": "亚马逊美国站折扣码查询｜折扣码",
+  "description": "带上你要买的规格与已看到的优惠条件，先找出冲突和待确认项，再到亚马逊美国站核对实际减免。免费，免登录。",
+  "brandName": "折扣码",
+  "domain": "amazon-90-off-or-more.shipsite-preview.dev",
+  "language": "zh",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "亚马逊美国站折扣码查询（免费）｜折扣码",
+    "description": "亚马逊美国站折扣码查询：免费对照手头的优惠条件与要买的规格，找出冲突和待确认项，再按优惠类型核对付款前的金额。",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "折扣码查询",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "de09c81b804285a9aa7be7b3c41037756d43f5e7a9f69662fba17f3858fc7e29",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:1378cec9d17aa7abdc663c14d1517eed68bab017eb87fe6f743039832d4e40d4",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "折扣核验方法｜折扣码",
+    "description": "了解折扣码如何判断你手上的优惠是否符合所选商品与购买资格。",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "折扣核验方法",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "298ef194aa560eb9a83a5442d8bf6c779dcf699331dea07a6989e528e1299dcb",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:3c986ff257c236468b4fc6297387f765a95f1b1cc37d092889002eabd697dee2",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "联系与纠错｜折扣码",
+    "description": "通过站内表单报告优惠核验错误、页面故障或提出隐私请求。",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "联系与纠错",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "39254cbeaecee25d3cc3f9c52b4cf823e4bb58142b72d84f9d4455e17510eb5a",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:ca5de5829fad32f0464fea8f67575a9101bca4669bc537d63b835263a8102143",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "查询隐私说明｜折扣码",
+    "description": "了解查询时该填什么、留言如何使用，以及跳转到亚马逊后适用的隐私规则。",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "查询隐私",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "ef3d498b1eb2e9f990dbcaf4c9aadbc980e277bd6155f1fe3a7856c3be2fb5bd",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:22528fdbf7659d66b0e74561b6c620c064d1908d85ea98f0ba2d11544164a010",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "优惠与联盟说明｜折扣码",
+    "description": "了解优惠何时以结账为准，以及本站如何通过联盟链接获得佣金。",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "优惠与联盟说明",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "6358207d30182dde4c3de534cdd43ab23b64c3177b6967b68253e1edb4b34600",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:8f9368e64cb4bed3ef51824a4fb90fd02864f29af258a56dcfefd0e92b1804bd",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "浏览器存储说明｜折扣码",
+    "description": "了解如何查看和清除单个网站的浏览器数据，以及这些设置与亚马逊优惠的区别。",
+    "index": false,
+    "canonical": "/https://site.example/cookies/",
+    "navLabel": "浏览器存储说明｜折扣码",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "990cab6343a9bf60bb8c193a17d90ad75b99a9125f283676b0b670e389fbb2a8",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:24c1156fc8036f6e2889e6abe5da340b1668678e1a83864a40188540b3aa9a0c",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  }
+],
+  "nav": [
+  {
+    "label": "折扣码查询",
+    "href": "/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#ffffff",
+  "surface": "#ffffff",
+  "text": "#292820",
+  "accent": "#5c4300",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "responsive",
+  "motionMotifs": [],
+  "typeScale": 1.35,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 72,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#292820",
+    "accent": "#5c4300",
+    "secondary": "#ffdc70",
+    "gradient": {
+      "angle": 180,
+      "from": "#ebe8e0",
+      "to": "#cec7b3"
+    },
+    "font": "'Microsoft YaHei', sans-serif",
+    "headingFont": "SimHei, sans-serif"
+  },
+  "variantDefaults": {},
+  "aestheticDirection": "规格对位",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1.1,
+      "section": 1.05
+    },
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.8,
+      "distance": 0.7
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "这笔优惠值得试吗？",
+    "lede": "先看所选规格与活动限制有没有冲突。"
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero"
+      },
+      {
+        "type": "tool",
+        "variant": "所选对所限，理由随差异展开",
+        "capability": "compare-offer"
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "prose",
+            "source": "eligibility"
+          },
+          {
+            "type": "steps",
+            "source": "example"
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "source": "checkout"
+      },
+      {
+        "type": "prose",
+        "source": "verification"
+      },
+      {
+        "type": "prose",
+        "source": "total"
+      },
+      {
+        "type": "prose",
+        "source": "troubleshooting"
+      },
+      {
+        "type": "prose",
+        "source": "shopping-choices"
+      },
+      {
+        "type": "prose",
+        "source": "site-note"
+      },
+      {
+        "type": "faq"
+      },
+      {
+        "type": "actions",
+        "source": "closing"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "method"
+        },
+        {
+          "type": "media",
+          "source": "method"
+        },
+        {
+          "type": "prose",
+          "source": "scope"
+        },
+        {
+          "type": "prose",
+          "source": "operator"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "result-report"
+        },
+        {
+          "type": "prose",
+          "source": "page-report"
+        },
+        {
+          "type": "prose",
+          "source": "privacy-request"
+        },
+        {
+          "type": "prose",
+          "source": "order-support"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "query-data"
+        },
+        {
+          "type": "prose",
+          "source": "form-data"
+        },
+        {
+          "type": "prose",
+          "source": "third-party"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "offer-validity"
+        },
+        {
+          "type": "prose",
+          "source": "affiliate"
+        },
+        {
+          "type": "prose",
+          "source": "feedback"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "steps",
+          "source": "browser-settings"
+        },
+        {
+          "type": "prose",
+          "source": "amazon"
+        },
+        {
+          "type": "prose",
+          "source": "questions"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "tool",
+          "variant": "所选对所限，理由随差异展开",
+          "capability": "compare-offer"
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "prose",
+              "source": "eligibility"
+            },
+            {
+              "type": "steps",
+              "source": "example"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "source": "checkout"
+        },
+        {
+          "type": "prose",
+          "source": "verification"
+        },
+        {
+          "type": "prose",
+          "source": "total"
+        },
+        {
+          "type": "prose",
+          "source": "troubleshooting"
+        },
+        {
+          "type": "prose",
+          "source": "shopping-choices"
+        },
+        {
+          "type": "prose",
+          "source": "site-note"
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "actions",
+          "source": "closing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "compare-offer",
+    "title": "逐项核对",
+    "jtbd": "把买家填写的美国站商品规格和自身资格与自带优惠条件逐项对照，输出已知冲突、相符或待确认的理由及按优惠类型区分的官方付款前核对步骤。",
+    "inputs": [
+      {
+        "id": "chosen",
+        "kind": "text",
+        "label": "准备购买的规格"
+      },
+      {
+        "id": "allowed",
+        "kind": "text",
+        "label": "活动限定的规格"
+      },
+      {
+        "id": "type",
+        "kind": "select",
+        "label": "优惠类型",
+        "options": [
+          {
+            "value": "unknown",
+            "label": "尚不清楚"
+          },
+          {
+            "value": "code",
+            "label": "手动输入的优惠码"
+          },
+          {
+            "value": "coupon",
+            "label": "页面领取的优惠券"
+          },
+          {
+            "value": "auto",
+            "label": "自动应用的活动"
+          }
+        ]
+      },
+      {
+        "id": "eligibility",
+        "kind": "select",
+        "label": "自身资格",
+        "options": [
+          {
+            "value": "unknown",
+            "label": "尚未确认"
+          },
+          {
+            "value": "yes",
+            "label": "已逐项确认，全部满足"
+          },
+          {
+            "value": "no",
+            "label": "至少一项不满足"
+          }
+        ]
+      },
+      {
+        "id": "product",
+        "kind": "text",
+        "label": "商品编号或名称"
+      },
+      {
+        "id": "target",
+        "kind": "text",
+        "label": "活动指定编号"
+      },
+      {
+        "id": "minimum",
+        "kind": "text",
+        "label": "最低消费（美元）"
+      },
+      {
+        "id": "subtotal",
+        "kind": "text",
+        "label": "合资格小计（美元）"
+      },
+      {
+        "id": "end",
+        "kind": "text",
+        "label": "截止时间与时区"
+      },
+      {
+        "id": "now",
+        "kind": "text",
+        "label": "核对时间与时区"
+      },
+      {
+        "id": "member",
+        "kind": "text",
+        "label": "会员要求"
+      },
+      {
+        "id": "mine",
+        "kind": "text",
+        "label": "我的会员资格"
+      },
+      {
+        "id": "region",
+        "kind": "text",
+        "label": "活动配送范围"
+      },
+      {
+        "id": "delivery",
+        "kind": "text",
+        "label": "我的配送范围"
+      },
+      {
+        "id": "subscription",
+        "kind": "text",
+        "label": "活动订购方式"
+      },
+      {
+        "id": "order",
+        "kind": "text",
+        "label": "我的订购方式"
+      }
+    ],
+    "output": {
+      "label": "核对结果",
+      "description": "逐项列出来自你的填写的限制、所选值和理由，汇总冲突优先；同时给出官方核对步骤与不含实际码的文本导出。"
+    },
+    "acceptance": [
+      {
+        "id": "pack",
+        "given": {
+          "chosen": "单只装",
+          "allowed": "双只装",
+          "type": "code"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "有已知冲突"
+          },
+          {
+            "kind": "contains",
+            "value": "双只装"
+          },
+          {
+            "kind": "contains",
+            "value": "输入"
+          },
+          {
+            "kind": "contains",
+            "value": "未核实实际减免"
+          }
+        ]
+      },
+      {
+        "id": "threshold",
+        "given": {
+          "chosen": "Blue",
+          "allowed": " blue ",
+          "minimum": "20.00",
+          "subtotal": "20",
+          "type": "coupon"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "规格相符"
+          },
+          {
+            "kind": "contains",
+            "value": "达到门槛"
+          },
+          {
+            "kind": "contains",
+            "value": "领取"
+          },
+          {
+            "kind": "contains",
+            "value": "待确认"
+          }
+        ]
+      },
+      {
+        "id": "ends",
+        "given": {
+          "end": "2026-12-11T12:00:00-08:00",
+          "now": "2026-12-11T12:00:00-08:00",
+          "type": "auto"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "已达截止"
+          },
+          {
+            "kind": "contains",
+            "value": "无需输入"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "查询值不上传、不进入地址，纯文本在本机导出。"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["把买家填写的美国站商品规格和自身资格与自带优惠条件逐项对照，输出已知冲突、相符或待确认的理由及按优惠类型区分的官方付款前核对步骤。"],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": null,
+  "assetPlan": [],
+  "recipeCss": ":root{--background:#ffffff;--surface:#ffffff;--accent:#5c4300;--on-accent:#ffffff;--text:#292820;--surface-alt:#ffdc70;--line:#766d51;--radius:8px}body{color:var(--text);line-height:1.8;overflow-wrap:anywhere}.ss-hero{background:var(--surface-alt)}.ss-tool{background:var(--surface);border-radius:12px}.ss-primary{color:white;background:var(--accent);border-radius:5px}.ss-primary:hover{background:#463300}.ss-primary:active,.clear:active{background:#2a2109;color:white;transform:translateY(2px)}.ss-primary[aria-disabled=true],button:disabled{background:#c7b57f;color:#342a14}input,select,textarea{border:2px solid var(--line);border-radius:5px;color:var(--text);background:white;font:inherit}input:hover,select:hover,textarea:hover{border-color:var(--accent);background:#fff9dc}select,progress{appearance:none}progress::-webkit-progress-bar{background:#e8e1ce}progress::-webkit-progress-value{background:var(--accent)}progress::-moz-progress-bar{background:var(--accent)}:focus-visible{outline:3px solid #19615c;outline-offset:3px}a,.clear,summary{color:var(--accent);text-decoration:underline}.clear:hover,a:hover{color:#125950}[data-state=result] .out,[data-state=success] .out{animation:arrive .18s ease-out}@keyframes arrive{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "compare-offer"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=SimHei:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "优惠核对",
+    "links": [
+      {
+        "label": "折扣码查询",
+        "href": "/"
+      },
+      {
+        "label": "折扣核验方法",
+        "href": "/about/"
+      },
+      {
+        "label": "联系与纠错",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "使用说明",
+    "links": [
+      {
+        "label": "查询隐私",
+        "href": "/privacy/"
+      },
+      {
+        "label": "优惠与联盟说明",
+        "href": "/terms/"
+      },
+      {
+        "label": "浏览器存储说明",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "本站独立运营，与亚马逊无隶属关系。"
+}

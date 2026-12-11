@@ -1,0 +1,16 @@
+{
+  "name": "折扣码",
+  "short_name": "折扣码",
+  "description": "带上你要买的规格与已看到的优惠条件，先找出冲突和待确认项，再到亚马逊美国站核对实际减免。免费，免登录。",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

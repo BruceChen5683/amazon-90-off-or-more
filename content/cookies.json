@@ -1,0 +1,45 @@
+{
+  "title": "浏览器存储说明｜折扣码",
+  "description": "了解如何查看和清除单个网站的浏览器数据，以及这些设置与亚马逊优惠的区别。",
+  "h1": "浏览器存储说明",
+  "heroText": "折扣码由站主独立运营。本页说明如何管理浏览器里的站点数据；填写商品规格等查询信息前，可先阅读[查询隐私说明](/privacy/)。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "browser-settings",
+      "title": "清除单个网站的数据",
+      "body": "以下以电脑版 Chrome 为例。清除前请留意，相关网站的登录状态或已保存的偏好可能会丢失。",
+      "steps": [
+        {
+          "title": "找到网站记录",
+          "body": "打开设置，依次进入「隐私与安全」「第三方 Cookie」「查看所有网站数据和权限」，搜索地址栏中显示的域名。"
+        },
+        {
+          "title": "只删除选中的记录",
+          "body": "在对应网址旁选择删除并确认，不必清除所有网站的数据。参见 [Chrome 官方帮助](https://support.google.com/chrome/answer/95647?hl=zh-Hans)（查阅于 2026 年 12 月 11 日）。"
+        }
+      ]
+    },
+    {
+      "id": "amazon",
+      "title": "浏览器设置与亚马逊优惠",
+      "body": "清除浏览器数据不会改变优惠券的活动截止时间。想了解优惠减免与联盟佣金的区别，请阅读[优惠与联盟说明](/terms/)。"
+    },
+    {
+      "id": "questions",
+      "title": "询问站点存储",
+      "body": "如对某条记录有疑问，请通过[联系与纠错](/contact/)表单提供浏览器名称、记录名称和出现时所在的页面。不要发送记录的值。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/cookies/",
+    "name": "浏览器存储说明",
+    "inLanguage": "zh-CN",
+    "publisher": {
+      "@type": "Organization",
+      "name": "折扣码"
+    }
+  }
+}

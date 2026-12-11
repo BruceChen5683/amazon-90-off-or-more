@@ -1,0 +1,51 @@
+{
+  "title": "联系与纠错｜折扣码",
+  "description": "通过站内表单报告优惠核验错误、页面故障或提出隐私请求。",
+  "h1": "联系与纠错：报告优惠码问题",
+  "heroText": "请用本页表单给站主留言。如需回复，请留下可用的联系方式；本站不承诺固定的回复时间。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "result-report",
+      "title": "判断有误",
+      "body": "若[折扣查询](/)的结果与你预期不同，请写明商品编号、规格、优惠条件、实际结果和预期结果。"
+    },
+    {
+      "id": "page-report",
+      "title": "页面无法使用",
+      "body": "请写明出问题的页面、使用的浏览器，以及哪一步出现了什么提示。"
+    },
+    {
+      "id": "privacy-request",
+      "title": "隐私请求",
+      "body": "若要查询或删除此前的留言，请说明大致发送日期及请求事项。填写前可看[查询隐私说明](/privacy/)。"
+    },
+    {
+      "id": "order-support",
+      "title": "订单与售后",
+      "body": "付款、发货或退款问题请联系亚马逊客服，本站无法查看或更改订单。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "折扣码",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "联系与纠错",
+            "item": "https://site.example/contact/"
+          }
+        ]
+      }
+    ]
+  }
+}

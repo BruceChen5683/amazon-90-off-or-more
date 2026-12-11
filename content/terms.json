@@ -1,0 +1,46 @@
+{
+  "title": "优惠与联盟说明｜折扣码",
+  "description": "了解优惠何时以结账为准，以及本站如何通过联盟链接获得佣金。",
+  "h1": "优惠与联盟说明",
+  "heroText": "核验结果供下单前参考，不构成对特定折扣幅度的承诺。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "offer-validity",
+      "title": "优惠以结账为准",
+      "body": "优惠可能过期，实际减免以付款前亚马逊官方结账页面为准。查看[折扣核验方法](/about/)可了解本站的判断依据。"
+    },
+    {
+      "id": "affiliate",
+      "title": "联盟佣金",
+      "body": "如果你通过本站的亚马逊联盟链接完成符合条件的购买，折扣码可能获得佣金。本站独立运营，不代表亚马逊。"
+    },
+    {
+      "id": "feedback",
+      "title": "链接有误",
+      "body": "如果本站的链接指向了错误页面，请通过[联系与纠错](/contact/)提供链接所在页面及跳转地址。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "折扣码",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "优惠与联盟说明",
+            "item": "https://site.example/terms/"
+          }
+        ]
+      }
+    ]
+  }
+}
