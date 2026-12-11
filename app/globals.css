@@ -53,7 +53,7 @@
 @media(max-width:420px){.ss-header .ss-header-row{width:100%;max-width:100%;min-width:0;gap:.5rem}.ss-header-row>*{min-width:0}.ss-header-drawer{max-width:calc(100vw - 2rem)}}
 
 /* Keep reading blocks on the same outer grid as the tool and chrome. */
-main>.ss-section.reading{padding-inline:0;grid-template-columns:minmax(0,1fr)}
+main>.ss-section.reading{grid-column:feature;inline-size:100%;padding-inline:0;grid-template-columns:[content-start] minmax(0,1fr) [content-end];justify-self:stretch}
 .reading>*{min-width:0;max-width:100%;overflow-wrap:anywhere}
 
 .load-example{display:inline-flex;align-items:center;font:inherit;text-decoration:underline;cursor:pointer;min-height:32px;background:transparent;color:inherit}.load-example:hover,.load-example:active{color:#002f35}.load-example:focus-visible{outline:2px solid currentColor}
