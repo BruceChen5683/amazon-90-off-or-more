@@ -1,0 +1,114 @@
+[
+  {
+    "id": "chosen",
+    "kind": "text",
+    "label": "准备购买的规格"
+  },
+  {
+    "id": "allowed",
+    "kind": "text",
+    "label": "活动限定的规格"
+  },
+  {
+    "id": "type",
+    "kind": "select",
+    "label": "优惠类型",
+    "options": [
+      {
+        "value": "unknown",
+        "label": "尚不清楚"
+      },
+      {
+        "value": "code",
+        "label": "手动输入的优惠码"
+      },
+      {
+        "value": "coupon",
+        "label": "页面领取的优惠券"
+      },
+      {
+        "value": "auto",
+        "label": "自动应用的活动"
+      }
+    ]
+  },
+  {
+    "id": "eligibility",
+    "kind": "select",
+    "label": "自身资格",
+    "options": [
+      {
+        "value": "unknown",
+        "label": "尚未确认"
+      },
+      {
+        "value": "yes",
+        "label": "已逐项确认，全部满足"
+      },
+      {
+        "value": "no",
+        "label": "至少一项不满足"
+      }
+    ]
+  },
+  {
+    "id": "product",
+    "kind": "text",
+    "label": "商品编号或名称"
+  },
+  {
+    "id": "target",
+    "kind": "text",
+    "label": "活动指定编号"
+  },
+  {
+    "id": "minimum",
+    "kind": "text",
+    "label": "最低消费（美元）"
+  },
+  {
+    "id": "subtotal",
+    "kind": "text",
+    "label": "合资格小计（美元）"
+  },
+  {
+    "id": "end",
+    "kind": "text",
+    "label": "截止时间与时区"
+  },
+  {
+    "id": "now",
+    "kind": "text",
+    "label": "核对时间与时区"
+  },
+  {
+    "id": "member",
+    "kind": "text",
+    "label": "会员要求"
+  },
+  {
+    "id": "mine",
+    "kind": "text",
+    "label": "我的会员资格"
+  },
+  {
+    "id": "region",
+    "kind": "text",
+    "label": "活动配送范围"
+  },
+  {
+    "id": "delivery",
+    "kind": "text",
+    "label": "我的配送范围"
+  },
+  {
+    "id": "subscription",
+    "kind": "text",
+    "label": "活动订购方式"
+  },
+  {
+    "id": "order",
+    "kind": "text",
+    "label": "我的订购方式"
+  }
+]

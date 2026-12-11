@@ -1,46 +1,45 @@
 {
-  "title": "查询隐私说明｜折扣码",
-  "description": "了解查询时该填什么、留言如何使用，以及跳转到亚马逊后适用的隐私规则。",
-  "h1": "查询隐私说明",
-  "heroText": "查询或留言时，请勿填写账号密码、验证码或付款资料。",
+  "title": "隐私政策 — 折扣码",
+  "description": "折扣码 的隐私政策：数据实践、承诺与联系方式。",
+  "h1": "隐私政策",
+  "heroText": "本页说明 折扣码 的隐私政策。最后更新见页脚版权年份；实践如有变更会先更新本页。",
   "ctas": [],
   "sections": [
     {
-      "id": "query-data",
-      "title": "查询填写范围",
-      "body": "使用[折扣查询](/)时，只填与优惠条款有关的信息。不要粘贴完整的订单摘要，以免带入姓名或收货地址。"
+      "id": "data-categories",
+      "title": "我们收集哪些数据",
+      "body": "本站处理以下类别的数据：What a visitor gives the tool (files, text, settings)（来源：the visitor；用途：to do the job the visitor asked for；保留：only for the request; not kept after it unless the visitor saves it；处理方：the visitor's own browser；法律依据：contract）。超出所述范围的个人数据不会被收集。 为了解哪些页面对访客有用，正式站会以汇总方式统计页面浏览和点击次数。统计不使用 Cookie、不使用访客或会话标识、不读取或写入你设备上的任何存储，各次记录互不关联，也无法关联到你本人；浏览器发送“请勿跟踪”或“全球隐私控制”信号时不会被统计。"
     },
     {
-      "id": "form-data",
-      "title": "留言如何处理",
-      "body": "站主保存留言及你自愿留下的联系方式，用于处理问题和回复。查询或删除留言资料，请前往[联系与纠错](/contact/)。"
+      "id": "processors",
+      "title": "数据处理方",
+      "body": "处理这些数据的一方：the visitor's own browser：What a visitor gives the tool (files, text, settings)。除此之外，数据不会提供给其他任何一方。"
     },
     {
-      "id": "third-party",
-      "title": "前往亚马逊后",
-      "body": "在亚马逊页面登录或购物时，相关数据由亚马逊按其隐私政策处理。"
+      "id": "retention",
+      "title": "数据保留",
+      "body": "各类数据的保留期限：What a visitor gives the tool (files, text, settings)：only for the request; not kept after it unless the visitor saves it。期限届满后数据会被删除。"
+    },
+    {
+      "id": "rights-contact",
+      "title": "你的权利",
+      "body": "你有权了解、更正或要求删除与你相关的数据。通过本站页面提供的联系渠道提出请求，运营者会在合理时限内回应。"
+    },
+    {
+      "id": "non-affiliation",
+      "title": "非官方声明",
+      "body": "本站是独立的非官方资料站，与其所介绍的产品或商标持有者无从属、赞助或背书关系。所有商标归其各自持有者所有。"
+    },
+    {
+      "id": "your-files",
+      "title": "你的文件",
+      "body": "在你设备上运行的处理不会上传任何文件。本站只匿名记录每次处理的概况（如时长、格式、是否成功），不记录文件内容或文件名。"
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "折扣码",
-            "item": "https://site.example/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "查询隐私",
-            "item": "https://site.example/privacy/"
-          }
-        ]
-      }
-    ]
+    "@type": "WebPage",
+    "name": "隐私政策",
+    "dateModified": "2026-12-11"
   }
 }
