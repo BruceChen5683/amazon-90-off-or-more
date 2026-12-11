@@ -19,7 +19,7 @@
 const primary = {
   messageLabel:'留言内容', replyLabel:'回复邮箱（选填）', sendMessage:'发送留言', sendingMessage:'正在发送…', storedMessage:'留言已保存。', retryMessage:'留言未能保存，请稍后重试。', limitedMessage:'发送次数过多，请稍后再试。', invalidMessage:'请填写有效的留言，再试一次。',
  faqTitle:'常见问题',
- specHint:'例如：蓝色，单只装', limitHint:'例如：蓝色，双只装', dateHint:'2026-12-11T12:00:00-08:00', missing:'先填写核对条件',run:'逐项核对',clear:'清空',more:'更多条件',save:'下载核对摘要',amazon:'打开亚马逊美国站',menu:'菜单',skip:'跳到主要内容',faq:'常见问题',credit:'由 ShipSite 构建',
+ exampleLabel:"试填一组规格",exampleCredit:"本站编写的包装规格对照示例，不代表正在进行的促销。",specHint:'例如：蓝色，单只装', limitHint:'例如：蓝色，双只装', dateHint:'2026-12-11T12:00:00-08:00', missing:'先填写核对条件',run:'逐项核对',clear:'清空',more:'更多条件',save:'下载核对摘要',amazon:'打开亚马逊美国站',menu:'菜单',skip:'跳到主要内容',faq:'常见问题',credit:'由 ShipSite 构建',
 
   // toolStart: "Start",
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",

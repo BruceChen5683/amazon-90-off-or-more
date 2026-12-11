@@ -7,33 +7,33 @@
   "sections": [
     {
       "id": "data-categories",
-      "title": "我们收集哪些数据",
-      "body": "本站处理以下类别的数据：What a visitor gives the tool (files, text, settings)（来源：the visitor；用途：to do the job the visitor asked for；保留：only for the request; not kept after it unless the visitor saves it；处理方：the visitor's own browser；法律依据：contract）。超出所述范围的个人数据不会被收集。 为了解哪些页面对访客有用，正式站会以汇总方式统计页面浏览和点击次数。统计不使用 Cookie、不使用访客或会话标识、不读取或写入你设备上的任何存储，各次记录互不关联，也无法关联到你本人；浏览器发送“请勿跟踪”或“全球隐私控制”信号时不会被统计。"
+      "title": "查询与留言分别处理",
+      "body": "[折扣码查询](/)只在浏览器里比较你输入的规格、条款和其他条件，不向站主发送这些值。联系表单不同：按下提交后，留言和你自愿留下的回邮地址会发送到本站，用于处理这项请求。不要填写密码、验证码、实际优惠码或付款资料。"
     },
     {
       "id": "processors",
-      "title": "数据处理方",
-      "body": "处理这些数据的一方：the visitor's own browser：What a visitor gives the tool (files, text, settings)。除此之外，数据不会提供给其他任何一方。"
+      "title": "谁能处理这些信息",
+      "body": "核对运算由你的设备完成。联系表单由本站的 Cloudflare 服务接收和保存，供站主查阅及回复。打开亚马逊链接后，你在对方页面输入的信息受其隐私规则约束。"
     },
     {
       "id": "retention",
-      "title": "数据保留",
-      "body": "各类数据的保留期限：What a visitor gives the tool (files, text, settings)：only for the request; not kept after it unless the visitor saves it。期限届满后数据会被删除。"
+      "title": "数据保留多久",
+      "body": "刷新或关闭当前查询页面后，工具不会恢复上次的填写。留言则保存在本站数据库中；清除浏览器数据不会删除已提交的留言。"
     },
     {
       "id": "rights-contact",
-      "title": "你的权利",
-      "body": "你有权了解、更正或要求删除与你相关的数据。通过本站页面提供的联系渠道提出请求，运营者会在合理时限内回应。"
+      "title": "查阅、更正或删除留言",
+      "body": "通过[联系与纠错](/contact/)说明你希望查阅、更正还是删除记录，并附上提交的大致日期和可供核对的信息。站主会在合理时限内处理。"
     },
     {
       "id": "non-affiliation",
-      "title": "非官方声明",
-      "body": "本站是独立的非官方资料站，与其所介绍的产品或商标持有者无从属、赞助或背书关系。所有商标归其各自持有者所有。"
+      "title": "站点归属",
+      "body": "折扣码由站主独立运营，与亚马逊不存在从属、赞助或背书关系。站主不能调取你的亚马逊账户、结账或订单记录。"
     },
     {
       "id": "your-files",
-      "title": "你的文件",
-      "body": "在你设备上运行的处理不会上传任何文件。本站只匿名记录每次处理的概况（如时长、格式、是否成功），不记录文件内容或文件名。"
+      "title": "下载与访问统计",
+      "body": "核对摘要是浏览器生成的文本文件。下载后由你保管，清空表单不会移除它。正式站只做汇总访问统计，不通过 Cookie 或访客标识关联记录；浏览器发出请勿跟踪或全球隐私控制信号时不参与统计。"
     }
   ],
   "schema": {
